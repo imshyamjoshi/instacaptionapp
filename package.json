@@ -1,5 +1,5 @@
 {
-  "name": "journal-app",
+  "name": "journal_app",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -9,7 +9,14 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "eas-cli": "^18.9.1",
     "expo": "~54.0.33",
+    "expo-clipboard": "~8.0.8",
+    "expo-document-picker": "^55.0.13",
+    "expo-file-system": "^55.0.17",
+    "expo-notifications": "~0.32.17",
+    "expo-sharing": "^55.0.18",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",
     "react-native": "0.81.5"

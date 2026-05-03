@@ -1,29 +1,28 @@
 {
   "expo": {
-    "name": "journal-app",
-    "slug": "journal-app",
+    "name": "Journal",
+    "slug": "journal-caption-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
+      "backgroundColor": "#F9F9F7"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#F9F9F7"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.journal.captionapp"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "extra": {
+      "eas": {
+        "projectId": "d2af0e64-c560-4a64-b1c8-979f4bf87a43"
+      }
+    },
+    "owner": "shyamjoshizen"
   }
 }
